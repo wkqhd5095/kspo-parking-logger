@@ -1,0 +1,2 @@
+fetched_at_utc,fetched_at_kst,parking_sum,http_status,latency_ms,attempt,error,raw
+2026-12-09T15:00:44Z,2026-12-10 00:00:44,560,200,855,1,,"[{""parking_sum"":560}]"
