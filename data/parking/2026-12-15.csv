@@ -127,3 +127,4 @@ fetched_at_utc,fetched_at_kst,parking_sum,http_status,latency_ms,attempt,error,r
 2026-12-15T01:20:23Z,2026-12-15 10:20:23,1862,200,1127,1,,"[{""parking_sum"":1862}]"
 2026-12-15T01:25:20Z,2026-12-15 10:25:20,1872,200,1086,1,,"[{""parking_sum"":1872}]"
 2026-12-15T01:30:31Z,2026-12-15 10:30:31,1862,200,1392,1,,"[{""parking_sum"":1862}]"
+2026-12-15T01:35:19Z,2026-12-15 10:35:19,,,15496,3,URLError: <urlopen error timed out>,
