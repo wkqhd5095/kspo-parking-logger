@@ -1,3 +1,4 @@
 fetched_at_utc,fetched_at_kst,parking_sum,http_status,latency_ms,attempt,error,raw
 2026-12-15T15:00:43Z,2026-12-16 00:00:43,547,200,913,1,,"[{""parking_sum"":547}]"
 2026-12-15T15:05:19Z,2026-12-16 00:05:19,548,200,1108,1,,"[{""parking_sum"":548}]"
+2026-12-15T15:10:25Z,2026-12-16 00:10:25,550,200,947,1,,"[{""parking_sum"":550}]"
